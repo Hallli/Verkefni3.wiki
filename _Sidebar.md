@@ -1,2 +1,2 @@
 ## Verkefni 3.1 Arduino Tinker 
-* 
+* [Arduino Verkefni 3.1 Tinker](https://github.com/Hallli/Verkefni3/wiki/verkefni-3-tinker)
