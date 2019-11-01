@@ -5,7 +5,7 @@ gera arduino borðið frá grunni vegna þess að tinkercad var ekki með
 Arduino Mega 2560 þeir höfðu bara Arduino Uno.
 Þannig að með hjálp Arnórs og mælingarnar hans þá gerðum við kubb með
 allar mælieiningar, lengd, breidd og hæðina.
-
+![](https://github.com/Hallli/Verkefni3/blob/master/myndir/arduino%20uno.png)
 
 
 
@@ -20,4 +20,4 @@ bæta við teikningar á kassanum svo að ég hafði vitað hvaða kassa ég át
 
 Hlekkur til tinkercad:https://www.tinkercad.com/things/fRHV2XHDvsz
 
-![](https://github.com/Hallli/Verkefni3/blob/master/myndir/arduino%20uno.png)
+
