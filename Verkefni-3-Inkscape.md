@@ -14,3 +14,5 @@ eftir að formið var allt tilbúið og passaði fyrir mig þá byrjaði ég að
 láta teikningar yfir það með nafninu minu og myndir af Georg Bjarnfreðsyni,
 geimveru og kisurnar minar og margt fleiri. Ég lét kassan líta út eins vel og ég gat
 með minni stíl og valdi timbur fyrir efni kassans.
+
+![](https://github.com/Hallli/Verkefni3/blob/master/myndir/haraldur%20sigfus%20wood%20uppfaert.pdf)
