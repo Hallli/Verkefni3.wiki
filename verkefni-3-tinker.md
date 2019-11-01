@@ -19,5 +19,6 @@ Eftir að ég klárði hulstrið þá ákvað ég að
 bæta við teikningar á kassanum svo að ég hafði vitað hvaða kassa ég átti.
 
 Hlekkur til tinkercad:https://www.tinkercad.com/things/fRHV2XHDvsz
+![](https://github.com/Hallli/Verkefni3/blob/master/myndir/tinkercad.png)
 
-
+![](https://github.com/Hallli/Verkefni3/blob/master/myndir/tinker.png)
