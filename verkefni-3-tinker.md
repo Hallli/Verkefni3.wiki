@@ -34,3 +34,9 @@ Hér er klárað verkefnið.
 ![](https://github.com/Hallli/Verkefni3/blob/master/myndir/tinkercad.png)
 
 ![](https://github.com/Hallli/Verkefni3/blob/master/myndir/tinker.png)
+
+og hérna eru myndir af boxinu sjálft.
+Eftir mikla tilhlökkun þá var loksins sent boxið til Hfj.
+hér er hulstrið
+![](https://github.com/Hallli/Verkefni3/blob/master/myndir/arduino%203d.jpg)
+![](https://github.com/Hallli/Verkefni3/blob/master/myndir/arduino%203d3.jpg)
