@@ -16,3 +16,5 @@ geimveru og kisurnar minar og margt fleiri. Ég lét kassan líta út eins vel o
 með minni stíl og valdi timbur fyrir efni kassans.
 
 ![](https://github.com/Hallli/Verkefni3/blob/master/myndir/haraldur%20sigfus%20wood%20uppfaert.pdf)
+![](https://github.com/Hallli/Verkefni3/blob/master/myndir/inkscape1.jpg)
+![](https://github.com/Hallli/Verkefni3/blob/master/myndir/inkscape3.jpg)
